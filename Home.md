@@ -5,6 +5,7 @@ It's the main difference with the Linux version.
 
 # emscripten
 
+## screen
 About the screen. The r3 code defines SCRW, SCRH. The aspect ratio can be different from the browser window dimensions.
 How does one stretch (SCRW, SCRH) to fit the browser window correctly?
 
@@ -23,4 +24,6 @@ To stretch the window (but without taking into account the aspect ratio) one can
 }
 ```
 
+## buttons
 
+It would be nice to have buttons for games
