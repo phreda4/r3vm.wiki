@@ -44,3 +44,5 @@ To stretch the window (but without taking into account the aspect ratio) one can
 
 It would be nice to have buttons for games so that they are playable on phone/tablet.
 
+# MacOS version?
+
