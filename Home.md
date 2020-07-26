@@ -4,16 +4,6 @@
 
 would be nice to have a single build mechanism for all versions, ie a single Makefile
 
-## r3 code in r3vm repo
-
-(?) should the /r3/* contents be shared with what is in r3d4? Can github express this, ie take a folder
-in one repo and make it available in another repo?
-
-### FNAME/FDIR?
-
-both words use internal knowledge of the struct dirent (order and sizes of elements).
-Should they be replaced by new r3 words?
-
 # Raspberry Pi
 
 Commenting out _|MAP_32BIT_ in the mmap call, is that causing issues?
