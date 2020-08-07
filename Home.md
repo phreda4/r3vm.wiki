@@ -4,11 +4,6 @@
 
 would be nice to have a single build mechanism for all versions, ie a single Makefile
 
-# Raspberry Pi
-
-Commenting out _|MAP_32BIT_ in the mmap call, is that causing issues?
-It's the main difference with the Linux version.
-
 # emscripten
 
 ## screen
@@ -34,5 +29,5 @@ To stretch the window (but without taking into account the aspect ratio) one can
 
 It would be nice to have buttons for games so that they are playable on phone/tablet.
 
-# MacOS version?
+
 
